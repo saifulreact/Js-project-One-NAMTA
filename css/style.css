@@ -1,0 +1,52 @@
+/* ================ common css part start here ============ */
+*{
+    margin: 0;
+    padding: 0;
+    outline: 0;
+}
+ul,li{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+}
+/* ===================== common css part end here man=========== */
+body{
+    background: #1C6EA4;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+
+}
+
+.main_div{
+    width: 50%;
+    background: transparent;
+    border: 1px solid #568F87;
+    border-radius: 2px;
+    flex-direction: column;
+    display: flex;
+    box-sizing: border-box;
+    box-shadow: #568F87;
+    
+}
+.input{
+padding: 20px 50px; 
+border: 1px solid aliceblue;
+background: #7A85C1;
+}
+.result{
+    width: 50%;
+    background: #568F87;
+    border: 1px solid black ;
+}
+.btn{
+    padding: 10px 30px;
+    border: 1px solid aliceblue;
+    border-radius: 5px;
+}
+.btn:hover{
+    background: 415E72;
+    color: black;
+}
